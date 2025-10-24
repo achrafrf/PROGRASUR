@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://progasur.vercel.app/sitemap.xml
+
+# Optional for better SEO hygiene
+User-agent: GPTBot
+Disallow: /private/

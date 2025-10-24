@@ -4,6 +4,10 @@ import { SmoothScrollProvider } from './components/SmoothScrollContext'
 export const metadata = {
   title: 'PROGASUR - Professionnel de Gardiennage et Sécurité',
   description: 'Votre partenaire de confiance pour des services de gardiennage, nettoyage et jardinage',
+  verification: { google: "google27951cad47cb4edd", }, 
+  openGraph: { title: 'PROGASUR',
+     description: 'Votre partenaire de confiance pour des services de gardiennage, nettoyage et jardinage',
+      images: ['/logo.png'], },
 }
 
 export default function RootLayout({ children }) {
