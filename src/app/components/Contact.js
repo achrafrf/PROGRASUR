@@ -47,7 +47,7 @@ export default function Contact() {
               <div className="contact-icon"><i className="fas fa-globe"></i></div>
               <div>
                 <h3>Site Web</h3>
-                <p>www.rogsur24.com</p>
+                <p>https://prograsur.vercel.app/</p>
               </div>
             </div>
             <div className="contact-item">

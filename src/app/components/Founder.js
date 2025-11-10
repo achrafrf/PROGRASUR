@@ -7,7 +7,7 @@ export default function Founder() {
         </div>
         <div className="founder-content">
           <div className="founder-image">
-            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="CHAKIK Rim" />
+            <img src="/proga.png" alt="CHAKIK Rim" />
           </div>
           <h3>CHAKIK Rim</h3>
           <p>Ingénieure d'état et lauréate de l'Ecole Nationale Supérieure Des Mines De Rabat</p>
